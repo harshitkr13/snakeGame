@@ -1,6 +1,13 @@
 # 🐍 Neon Snake
 
 > A modern implementation of the classic **Snake Game** built with **HTML, CSS, and Vanilla JavaScript**. Featuring a sleek glassmorphism interface, responsive design, smooth animations, dynamic difficulty, and exciting power-ups—all without any external libraries or frameworks.
+
+## 🌐 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/🎮%20Play%20Now-Live%20Demo-brightgreen?style=for-the-badge)](https://snake-game-steel-mu.vercel.app)
+
+👉 **[https://snake-game-steel-mu.vercel.app](https://snake-game-steel-mu.vercel.app)**
+
 ---
 
 ## 📖 About the Project
@@ -162,13 +169,13 @@ Neon-Snake/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/harshitkr13/Neon-Snake.git
+git clone https://github.com/harshitkr13/snakeGame.git
 ```
 
 ### Navigate to the Project
 
 ```bash
-cd Neon-Snake
+cd snakeGame
 ```
 
 ### Run the Game
